@@ -1,0 +1,68 @@
+<div class="container mt-5">
+  <h2 class="mb-4 text-center text-primary fw-bold">Available Courses</h2>
+
+  <div class="row mb-4 justify-content-center">
+    <div class="col-md-6">
+      <div class="card shadow-sm p-3">
+        <label class="form-label fw-bold text-secondary">Filter by Category:</label>
+        <select class="form-select" title="Filter by Category" [(ngModel)]="selectedCategory">
+          <option value="All">All Categories</option>
+          <option value="Programming">Programming</option>
+          <option value="Design">Design</option>
+          <option value="Marketing">Marketing</option>
+          <option value="Business">Business</option>
+        </select>
+      </div>  
+    </div>
+  </div>
+
+  <div class="row">
+    @for (course of courses; track course.id) {
+      
+      @if (selectedCategory === 'All' || course.category === selectedCategory) {
+        <div class="col-md-4 mb-4">
+          
+          <div class="card h-100 shadow-sm transition-all" 
+               [ngClass]="{'border-danger border-2': course.seats === 0}" 
+               [ngStyle]="{'background-color': course.seats <= 2 && course.seats > 0 ? '#fff3cd' : 'white'}">
+            
+            <img [src]="course.image" class="card-img-top p-2" title="caa" [alt]="course.title" style="height: 180px; object-fit: contain;">
+            
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-primary">{{ course.title | uppercase }}</h5>
+              <p class="card-text mb-1 text-muted"><strong>Instructor:</strong> {{ course.instructor }}</p>
+              <p class="card-text mb-2 text-success fs-5 fw-bold"><strong>Price:</strong> {{ course.price | currency }}</p>
+              
+              <div class="mt-2 mb-3">
+                <small class="d-block text-secondary fw-bold mb-1">Core Skills:</small>
+                @for (skill of (course.skills || []); track $index) {
+                  <span class="badge bg-info text-dark me-1 shadow-sm">{{ skill }}</span>
+                } @empty {
+                  <span class="text-muted small italic">No specific skills listed</span>
+                }
+              </div>
+
+              <div class="mt-auto">
+                @if (course.seats === 0) {
+                  <div class="alert alert-danger p-2 text-center fw-bold">Course Full</div>
+                } @else if (course.seats <= 2) {
+                  <div class="alert alert-warning p-2 text-center">Almost Full! ({{course.seats}} left)</div>
+                } @else {
+                  <p class="text-success fw-bold">Available Seats: {{ course.seats }}</p>
+                }
+
+                <button class="btn w-100 shadow-sm" 
+                        [ngClass]="course.seats === 0 ? 'btn-secondary' : 'btn-primary'"
+                        [disabled]="course.seats === 0" 
+                        (click)="register(course)">
+                  {{ course.seats === 0 ? 'Closed' : 'Register Now' }}
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      }
+    }
+  </div>
+</div>

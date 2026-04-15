@@ -1,0 +1,20 @@
+<div class="container mt-4">
+  <h1 class="text-primary">Course Order System</h1>
+  
+  <div class="card p-3 mb-4 bg-light">
+    <label class="form-label fw-bold">Select Category:</label>
+    <app-category (categoryChanged)="catIdForFilter = $event"></app-category>
+  </div>
+  
+  <hr>
+  
+  <app-products 
+    [selectedCatId]="catIdForFilter" 
+    (priceAdded)="totalOrderPrice = totalOrderPrice + $event">
+  </app-products>
+
+  <div class="alert alert-info mt-4 d-flex justify-content-between align-items-center">
+    <h2>Total Bill:</h2>
+    <h2 class="fw-bold">{{ totalOrderPrice | currency }}</h2>
+  </div>
+</div>

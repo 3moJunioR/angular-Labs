@@ -1,0 +1,16 @@
+<p-table [value]="students" [tableStyle]="{'min-width': '50rem'}" class="mt-4">
+    <ng-template pTemplate="header">
+        <tr>
+            <th>Name</th>
+            <th>Track</th>
+            <th>Grade</th>
+        </tr>
+    </ng-template>
+    <ng-template pTemplate="body" let-std>
+        <tr>
+            <td>{{std.name}}</td>
+            <td><p-tag [value]="std.track" severity="info"></p-tag></td>
+            <td>{{std.grade}}</td>
+        </tr>
+    </ng-template>
+</p-table>

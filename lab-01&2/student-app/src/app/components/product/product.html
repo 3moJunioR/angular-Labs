@@ -1,0 +1,19 @@
+<div class="row">
+  @for (course of allCourses; track course.id) {
+    @if (selectedCatId == 0 || course.catId == selectedCatId) {
+      <div class="col-md-4 mb-3">
+        <div class="card h-100 shadow-sm">
+          <img [src]="course.image" class="card-img-top" alt="course image" style="height: 150px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title text-primary">{{ course.title }}</h5>
+            <p class="card-text">Instructor: {{ course.instructor }}</p>
+            <p class="fw-bold">Price: {{ course.price | currency }}</p>
+            <button class="btn btn-success w-100" (click)="buy(course.price)">Register</button>
+          </div>
+        </div>
+      </div>
+    }
+  } @empty {
+    <div class="alert alert-warning">No courses found for this category.</div>
+  }
+</div>
