@@ -1,0 +1,34 @@
+﻿using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Madrasty_API.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class StudentController(Madrasty_API.UnitOfWork.UnitOfWork uof)
+        : ControllerBase
+    {
+        [HttpGet("GetAllStudents")]
+        public async Task<IActionResult> GetAllStudnets()
+        {
+            var students = uof.StudentRepository.GetAllAsync();
+
+            return Ok(students);
+        }
+
+        [HttpGet("GetStudentById/{id}")]
+        public async Task<IActionResult> GetStudentById(int id)
+        {
+            var student = await uof.StudentRepository.GetByIdAsync(id);
+            if (student is null)
+                return NotFound();
+            return Ok(student);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> AddStudent(AddStudetDto)
+        {
+
+        }
+    }
+}

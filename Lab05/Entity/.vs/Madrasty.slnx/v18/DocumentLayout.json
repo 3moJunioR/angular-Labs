@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\dtos\\student\\getallstudentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\dtos\\student\\getallstudentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\dtos\\course\\getallcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\dtos\\course\\getallcoursesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\unitofworks\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\unitofworks\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\dtos\\updatecoursegradedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\dtos\\updatecoursegradedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\dtos\\course\\updatecoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\dtos\\course\\updatecoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\entities\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\entities\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\authmodels\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\authmodels\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\dtos\\course\\addcoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\dtos\\course\\addcoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\entities\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\entities\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|c:\\users\\ka\\desktop\\iti\\angular\\labs\\lab5\\madrasty\\madrasty-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A03C7A-9504-99E8-D521-A050257A8D5E}|Madrasty-API\\Madrasty-API.csproj|solutionrelative:madrasty-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetAllStudentsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Student\\GetAllStudentsDTO.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\DTOs\\Student\\GetAllStudentsDTO.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Student\\GetAllStudentsDTO.cs",
+              "RelativeToolTip": "Madrasty-API\\DTOs\\Student\\GetAllStudentsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T22:29:18.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\UnitOfWorks\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\UnitOfWorks\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\UnitOfWorks\\UnitOfWork.cs",
+              "RelativeToolTip": "Madrasty-API\\UnitOfWorks\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:55:21.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateCourseGradeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\UpdateCourseGradeDTO.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\DTOs\\UpdateCourseGradeDTO.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\UpdateCourseGradeDTO.cs",
+              "RelativeToolTip": "Madrasty-API\\DTOs\\UpdateCourseGradeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:46:07.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\Student.cs",
+              "RelativeToolTip": "Madrasty-API\\Entities\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:31:23.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Entities\\StudentCourse.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\StudentCourse.cs",
+              "RelativeToolTip": "Madrasty-API\\Entities\\StudentCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T13:29:39.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\AuthModels\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\AuthModels\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\AuthModels\\LoginModel.cs",
+              "RelativeToolTip": "Madrasty-API\\AuthModels\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:59:01.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Madrasty-API\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:56:08.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Madrasty-API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwGEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:53:16.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetAllCoursesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Course\\GetAllCoursesDTO.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\DTOs\\Course\\GetAllCoursesDTO.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Course\\GetAllCoursesDTO.cs",
+              "RelativeToolTip": "Madrasty-API\\DTOs\\Course\\GetAllCoursesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:42:59.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateCourseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Course\\UpdateCourseDTO.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\DTOs\\Course\\UpdateCourseDTO.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Course\\UpdateCourseDTO.cs",
+              "RelativeToolTip": "Madrasty-API\\DTOs\\Course\\UpdateCourseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:42:51.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddCourseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Course\\AddCourseDTO.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\DTOs\\Course\\AddCourseDTO.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\DTOs\\Course\\AddCourseDTO.cs",
+              "RelativeToolTip": "Madrasty-API\\DTOs\\Course\\AddCourseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:42:41.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Topic.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\Topic.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Entities\\Topic.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\Topic.cs",
+              "RelativeToolTip": "Madrasty-API\\Entities\\Topic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:40:48.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Entities\\Course.cs",
+              "RelativeToolTip": "Madrasty-API\\Entities\\Course.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:40:40.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Madrasty-API\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:38:50.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Program.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Program.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Program.cs",
+              "RelativeToolTip": "Madrasty-API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:38:49.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Madrasty-API\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\ka\\Desktop\\ITI\\Angular\\Labs\\Lab5\\Madrasty\\Madrasty-API\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Madrasty-API\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAnwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:28:29.107Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
